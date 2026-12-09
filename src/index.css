@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --yasmin-cream: #FFFBF5;
+    --yasmin-cream-deep: #FFF5E9;
+    --yasmin-surface: #FFFFFF;
+    --yasmin-orange: #F97316;
+    --yasmin-orange-dark: #EA580C;
+    --yasmin-orange-soft: #FFEDD5;
+    --yasmin-ink: #1E1B18;
+    --yasmin-muted: #6B5E54;
+    --yasmin-border: #EFE2D3;
+  }
+
+  html {
+    font-family: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--yasmin-cream);
+    color: var(--yasmin-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom scrollbar hiding for horizontal scrollers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.mask-fade-soft {
+  -webkit-mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 56%, transparent 96%);
+  mask-image: radial-gradient(ellipse 68% 66% at 50% 50%, #000 56%, transparent 96%);
+}
+
+.mask-icon-soft {
+  -webkit-mask-image: radial-gradient(ellipse 76% 78% at 50% 54%, #000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 76% 78% at 50% 54%, #000 72%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
