@@ -1,0 +1,8 @@
+{
+  "name": "مركز ياسمين لضيافة الأطفال",
+  "description": "تطبيق جوال لإدارة مركز ياسمين لضيافة الأطفال والتواصل بين المركز وأولياء الأمور ومتابعة الحضور والأنشطة والبرامج التعليمية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
